@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+.venv/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Scrapy cache
+.scrapy/
+
+# MySQL dumps or local DB files (if any)
+*.sql
+*.db
+
+# macOS metadata
+.DS_Store
+
+
